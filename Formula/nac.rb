@@ -1,20 +1,20 @@
 class Nac < Formula
   desc "Command-line tooling for Native Application Capsules"
   homepage "https://github.com/douglascorrea/nac"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/douglascorrea/nac/releases/download/v0.1.0/nac-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "58914daa07ca5f5479451dd271f9240a8a197e9d434669e9a240cda09eeb8fa0"
+      url "https://github.com/douglascorrea/nac-releases/releases/download/v0.1.1/nac-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "bef3c6e4913c5460222bbcddda49c8ee56d893072cf185afa5c794e068d55a6a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglascorrea/nac/releases/download/v0.1.0/nac-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "a2d6a0204e75deeeb6ade4cac78e8b08c4c5273d08bef819f1e28cc2a9f0a40f"
+      url "https://github.com/douglascorrea/nac-releases/releases/download/v0.1.1/nac-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "d52a5959913ff81d3e4cba8ccdd57400e22d7f267984ab51a969da565d575b09"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/douglascorrea/nac/releases/download/v0.1.0/nac-cli-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "67617ec427f63f73df789b2d38e30b02e006efd69bfc951ae9364b98575ff11f"
+    url "https://github.com/douglascorrea/nac-releases/releases/download/v0.1.1/nac-cli-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "d370a03f47733c1e465b807cf1ee64924082f996e96481c1f07057d68ab5df8f"
   end
   license any_of: ["MIT", "Apache-2.0"]
 
